@@ -21,6 +21,6 @@ export default defineConfig(({ mode }) => ({
     },
   },
   build: {
-    outDir: "out", // ✅ Add this
+    outDir: "dist", // ✅ Add this
   },
 }));
